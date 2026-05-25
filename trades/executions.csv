@@ -1,0 +1,1 @@
+timestamp,trade_id,ticker,direction,entry_price,quantity,stop_loss,take_profit,exit_price,exit_time,pnl,pnl_percent,status,reasoning,trader_alignment,tradingview_signal,institutional_flow

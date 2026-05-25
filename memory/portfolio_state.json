@@ -1,0 +1,21 @@
+{
+  "last_updated": "2026-05-24T19:27:00Z",
+  "account_balance": 10000.00,
+  "unrealized_pnl": 0.00,
+  "realized_pnl_today": 0.00,
+  "realized_pnl_week": 0.00,
+  "realized_pnl_month": 0.00,
+  "open_positions": [],
+  "closed_trades_today": [],
+  "performance_metrics": {
+    "total_trades": 0,
+    "winning_trades": 0,
+    "losing_trades": 0,
+    "win_rate_percent": 0,
+    "avg_win": 0,
+    "avg_loss": 0,
+    "profit_factor": 0,
+    "sharpe_ratio": 0,
+    "max_drawdown_percent": 0
+  }
+}

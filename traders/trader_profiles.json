@@ -1,0 +1,86 @@
+{
+  "last_updated": "2026-05-24",
+  "account_balance_start": 10000,
+  "monthly_profit_target": 0.035,
+  "traders": [
+    {
+      "id": 1,
+      "name": "Trader Alpha",
+      "social_handles": {
+        "x.com": "",
+        "instagram": "",
+        "reddit": "",
+        "youtube": "",
+        "youtube2": "",
+        "website": "",
+        "tradezella": "",
+        "bullishbears.com": ""
+      },
+      "status": "active",
+      "notes": "Fill in your trader handles here"
+    },
+    {
+      "id": 2,
+      "name": "Umar Ashraf",
+      "social_handles": {
+        "x.com": "https://x.com/umarashraf",
+        "instagram": "https://www.instagram.com/umarashraf/",
+        "reddit": "",
+        "youtube": "https://www.youtube.com/@UmarAshraf28",
+        "youtube2": "",
+        "website": "",
+        "tradezella": "https://www.tradezella.com/?via=umar"
+      },
+      "status": "active",
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "name": "Alex Gonzalez",
+      "social_handles": {
+        "x.com": "https://x.com/FXAlexGI",
+        "instagram": "",
+        "reddit": "",
+        "youtube": "https://www.youtube.com/@fxalexg__",
+        "youtube2": "https://www.youtube.com/@SwingTradingLabPodcast",
+        "website": "https://fxalexg.com/",
+        "tradezella": "",
+        "bullishbears.com": ""
+      },
+      "status": "active",
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "name": "Bernd Skorupinski",
+      "social_handles": {
+        "x.com": "",
+        "instagram": "https://www.instagram.com/bernd_skorupinski/",
+        "reddit": "",
+        "youtube": "https://www.youtube.com/channel/UCZkDsQN0Haazs_gwSPQUkWg",
+        "youtube2": "",
+        "website": "https://www.onlinetradingcampus.com/",
+        "tradezella": "",
+        "bullishbears.com": ""
+      },
+      "status": "active",
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "name": "Timothy Sykes",
+      "social_handles": {
+        "x.com": "",
+        "instagram": "",
+        "reddit": "https://www.reddit.com/r/Daytrading/",
+        "youtube": "https://www.youtube.com/channel/UCoSG43KFjTe0trsteSQ46Ng",
+        "youtube2": "",
+        "website": "https://www.timothysykes.com/",
+        "tradezella": "",
+        "bullishbears.com": "https://bullishbears.com/tim-sykes-review/"
+      },
+      "status": "active",
+      "notes": ""
+    }
+  ]
+}

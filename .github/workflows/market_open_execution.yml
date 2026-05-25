@@ -1,0 +1,27 @@
+name: Market Open - Execute Trades
+
+on:
+  schedule:
+    - cron: '35 14 * * 1-5'  # 9:35 AM EST = 2:35 PM UTC
+  workflow_dispatch:
+
+jobs:
+  execute-trades:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - run: pip install anthropic requests
+      - run: python scripts/execute_trades.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLICKUP_API_KEY: ${{ secrets.CLICKUP_API_KEY }}
+          TRADING_MODE: "PAPER"
+      - run: |
+          git config user.name "Claude Execution Agent"
+          git config user.email "execution@trading-system.local"
+          git add trades/executions.csv memory/portfolio_state.json
+          git commit -m "Trades: $(date +%Y-%m-%d)" || echo "No trades"
+          git push

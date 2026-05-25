@@ -1,0 +1,47 @@
+{
+  "current_active_instrument": "crypto",
+  "progression_history": {
+    "crypto": {
+      "status": "ACTIVE_LEARNING",
+      "start_date": "2026-05-24",
+      "total_trades": 0,
+      "winning_trades": 0,
+      "win_rate_percent": 0,
+      "max_drawdown_percent": 0,
+      "graduation_criteria": {
+        "min_win_rate": 55,
+        "min_trades": 50,
+        "max_drawdown": -8
+      },
+      "graduated": false,
+      "graduation_date": null
+    },
+    "forex": {
+      "status": "LOCKED",
+      "unlocked_by": "crypto",
+      "graduation_criteria": {
+        "min_win_rate": 58,
+        "min_trades": 75,
+        "max_drawdown": -6
+      }
+    },
+    "commodities": {
+      "status": "LOCKED",
+      "unlocked_by": "forex",
+      "graduation_criteria": {
+        "min_win_rate": 60,
+        "min_trades": 50,
+        "max_drawdown": -7
+      }
+    },
+    "indices": {
+      "status": "LOCKED",
+      "unlocked_by": "commodities",
+      "graduation_criteria": {
+        "min_win_rate": 62,
+        "min_trades": 50,
+        "max_drawdown": -5
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+name: Weekly Review & Progression
+
+on:
+  schedule:
+    - cron: '0 22 * * 5'  # Friday 5 PM EST = 10 PM UTC
+  workflow_dispatch:
+
+jobs:
+  supervisor-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - run: pip install anthropic requests
+      - run: python scripts/weekly_supervisor_review.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLICKUP_API_KEY: ${{ secrets.CLICKUP_API_KEY }}
+      - run: |
+          git config user.name "Claude Supervisor"
+          git config user.email "supervisor@trading-system.local"
+          git add memory/*.md memory/*.json
+          git commit -m "Weekly review: $(date +%Y-%m-%d)" || echo "No changes"
+          git push

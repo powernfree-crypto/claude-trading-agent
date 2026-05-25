@@ -1,0 +1,26 @@
+name: Intelligence Agent (Weekly)
+
+on:
+  schedule:
+    - cron: '0 1 * * 1'  # Sunday 8 PM EST = Monday 1 AM UTC
+  workflow_dispatch:
+
+jobs:
+  intelligence-gathering:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - run: pip install anthropic requests beautifulsoup4
+      - run: python scripts/scrape_traders.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+      - run: |
+          git config user.name "Claude Intelligence Agent"
+          git config user.email "agent@trading-system.local"
+          git add traders/*.md data/market_movers.json
+          git commit -m "Intelligence update: $(date +%Y-%m-%d)" || echo "No changes"
+          git push

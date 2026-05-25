@@ -1,0 +1,30 @@
+{
+  "account_info": {
+    "mode": "PAPER_TRADING",
+    "starting_balance": 10000,
+    "current_balance": 10000,
+    "currency": "USD",
+    "paper_trade_start_date": "2026-05-24"
+  },
+  "risk_parameters": {
+    "monthly_profit_target_percent": 3.5,
+    "max_risk_per_trade_percent": 1.5,
+    "daily_portfolio_heat_limit_percent": 6.0,
+    "max_concurrent_trades": 4,
+    "weekly_drawdown_pause_threshold_percent": -5.0,
+    "min_risk_reward_ratio": 2.0
+  },
+  "paper_trading_rules": {
+    "simulate_slippage": true,
+    "slippage_pips": 2,
+    "simulate_commission": true,
+    "commission_per_lot": 7.0,
+    "log_all_decisions": true
+  },
+  "trading_hours": {
+    "timezone": "America/New_York",
+    "market_open": "09:30",
+    "market_close": "16:00",
+    "allowed_trading_days": [1, 2, 3, 4, 5]
+  }
+}
